@@ -52,5 +52,5 @@ I build backend systems, cloud-native architectures, and data pipelines. Previou
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=prathameshpatil24&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathameshpatil24&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathameshpatil24&layout=compact&theme=github_dark&hide_border=true&hide=css,scss,html,sass" alt="Top Languages" height="170" />
 </p>
