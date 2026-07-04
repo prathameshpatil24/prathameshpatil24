@@ -39,8 +39,9 @@ I build backend systems, cloud-native architectures, and data pipelines. Previou
       <p><code>Python</code> <code>RAG</code> <code>LLM</code> <code>GDPR</code> <code>German Law</code></p>
     </td>
     <td width="50%">
-      <h3><a href="https://github.com/prathameshpatil24/Eventflow">⚡ EventFlow</a></h3>
-      <p>Cloud-native, event-driven platform for collecting, storing, and exploring application usage events — built for scalability and analytics.</p>
+      <h3><a href="https://github.com/prathameshpatil24/Data-Quality-Scoring-Framework">⚡ Data-Quality-Scoring-Framework
+</a></h3>
+      <p>A statistical framework for quantifying, scoring, and monitoring data quality across four dimensions (completeness, consistency, accuracy, timeliness) — applied to the UCI Air Quality dataset.</p>
       <p><code>TypeScript</code> <code>Event-Driven</code> <code>Scalable Design</code></p>
     </td>
   </tr>
